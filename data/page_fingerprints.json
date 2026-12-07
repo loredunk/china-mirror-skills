@@ -2,57 +2,57 @@
   "tuna-pypi": {
     "name": "TUNA PyPI Help Page",
     "url": "https://mirrors.tuna.tsinghua.edu.cn/help/pypi/",
-    "fingerprint": "c74e8aa5ea28d01e9e7eb2a957d50d2f6f0e657f32f045aad6b9d7ad064e0ede",
-    "last_checked": "2026-11-30T22:13:07.422792Z",
-    "last_changed": "2026-11-30T22:13:07.422802Z"
+    "fingerprint": "d71746ab5e0d6b8ca56f62a09c1dfa75bbe974804bdc98d46f91ed160722e7cc",
+    "last_checked": "2026-12-07T22:39:41.725110Z",
+    "last_changed": "2026-12-07T22:39:41.725122Z"
   },
   "ustc-pypi": {
     "name": "USTC PyPI Help Page",
     "url": "https://mirrors.ustc.edu.cn/help/pypi.html",
     "fingerprint": "15fca60676663b4d5a8a40b8d5b1bdafaa07db335a9c37a354df59e0cca3ef58",
-    "last_checked": "2026-11-30T22:13:08.621834Z",
+    "last_checked": "2026-12-07T22:39:43.208440Z",
     "last_changed": "2026-11-30T22:13:08.621844Z"
   },
   "npmmirror-home": {
     "name": "npmmirror Homepage",
     "url": "https://npmmirror.com",
     "fingerprint": "24f8c072364f9e3787c7883ba77dd95c7d95841b521e05510bafe513b89c6344",
-    "last_checked": "2026-11-30T22:13:09.594623Z",
+    "last_checked": "2026-12-07T22:39:44.252324Z",
     "last_changed": "2026-10-26T15:59:40.618720Z"
   },
   "tuna-docker-ce": {
     "name": "TUNA Docker CE Help Page",
     "url": "https://mirrors.tuna.tsinghua.edu.cn/help/docker-ce/",
-    "fingerprint": "ffbae9b870d7e8bae553983dfa438c9be7eb21777ed3c8040af1e1bdaaa576fa",
-    "last_checked": "2026-11-30T22:13:10.701753Z",
-    "last_changed": "2026-11-30T22:13:10.701763Z"
+    "fingerprint": "8b7b16082cde2a0535917dfa54f15336dd4abc2322cce83b943f0373451e2360",
+    "last_checked": "2026-12-07T22:39:45.511959Z",
+    "last_changed": "2026-12-07T22:39:45.511969Z"
   },
   "ustc-cargo": {
     "name": "USTC Cargo Mirror Help",
     "url": "https://mirrors.ustc.edu.cn/help/crates.io-index.html",
     "fingerprint": "d0973c077d3159611c0ef824258f8355ad6ea1dbe48e1cd2ab8ea4b43b9db2f9",
-    "last_checked": "2026-11-30T22:13:11.345778Z",
+    "last_checked": "2026-12-07T22:39:46.183027Z",
     "last_changed": "2026-11-30T22:13:11.345788Z"
   },
   "goproxy-cn": {
     "name": "goproxy.cn Homepage",
     "url": "https://goproxy.cn",
     "fingerprint": "f250e33821b9a8908788a62bdc7fa4f01fa845db7959a511ddf50f76099bf141",
-    "last_checked": "2026-11-30T22:13:12.141622Z",
+    "last_checked": "2026-12-07T22:39:47.813225Z",
     "last_changed": "2026-11-30T22:13:12.141632Z"
   },
   "tuna-github-release": {
     "name": "TUNA GitHub Release Help",
     "url": "https://mirrors.tuna.tsinghua.edu.cn/help/github-release/",
-    "fingerprint": "d019879f879b56484ebd7c228d73f5ea5611dfb48f5e1050ef7c0c21576abddf",
-    "last_checked": "2026-11-30T22:13:12.705391Z",
-    "last_changed": "2026-11-30T22:13:12.705401Z"
+    "fingerprint": "51855074b22de2a17dbbb5a47ff5167c939212e5b3bc8ea821e47678f65e3f9f",
+    "last_checked": "2026-12-07T22:39:48.449035Z",
+    "last_changed": "2026-12-07T22:39:48.449045Z"
   },
   "ustc-github-release": {
     "name": "USTC GitHub Release Help",
     "url": "https://mirrors.ustc.edu.cn/help/github-release.html",
     "fingerprint": "e1f7ce9c952de10ead8fe33653dbbfc0138b439fff091098559c0c8bcd1f516d",
-    "last_checked": "2026-11-30T22:13:13.362812Z",
+    "last_checked": "2026-12-07T22:39:49.122651Z",
     "last_changed": "2026-11-30T22:13:13.362820Z"
   }
 }
