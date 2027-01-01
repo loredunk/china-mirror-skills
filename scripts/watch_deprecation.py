@@ -14,7 +14,6 @@ from datetime import datetime
 from pathlib import Path
 
 import requests
-import yaml
 
 # Pages to watch for deprecation/policy changes
 WATCH_PAGES = [

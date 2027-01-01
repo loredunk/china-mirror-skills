@@ -6,10 +6,8 @@ Generates a comprehensive README based on mirrors.yml data and templates.
 """
 
 import json
-import os
 import sys
 from pathlib import Path
-from datetime import datetime
 from urllib.parse import urlparse
 
 import yaml
